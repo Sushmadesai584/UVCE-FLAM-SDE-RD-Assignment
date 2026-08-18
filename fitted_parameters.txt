@@ -1,0 +1,18 @@
+UVCE / FLAM Assignment — Final Parameters
+
+theta = 29.9999729322 degrees
+M     = 0.0299999969
+X     = 54.9999982128
+
+Recommended submission values:
+theta = 30 degrees
+M = 0.03
+X = 55
+
+Fit statistics:
+points = 1500
+L1 residual = 0.00383970815789
+MAE = 2.55980543859e-06
+RMSE = 3.48616115132e-06
+max absolute residual = 1.76150548568e-05
+inferred t range = 6.04940547 to 59.99517070
